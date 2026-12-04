@@ -1,4 +1,4 @@
-  const  API_BASE_URL = "http://localhost:5000/api";
+const API_BASE_URL = "http://campusfind-api-ten.vercel.app/api";
 
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
@@ -17,7 +17,9 @@ async function checkApiHealth() {
     const result = await response.json();
     console.info("CampusFind API:", result.message);
   } catch (error) {
-    console.info("CampusFind API is not reachable yet. Start the backend with npm run dev.");
+    console.info(
+      "CampusFind API is not reachable yet. Start the backend with npm run dev.",
+    );
   }
 }
 

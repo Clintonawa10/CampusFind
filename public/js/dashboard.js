@@ -1,4 +1,4 @@
-const DASHBOARD_API = "http://localhost:5000/api";
+const DASHBOARD_API = "http://campusfind-api-ten.vercel.app/api";
 const DASHBOARD_BUCKET = "campusfind-items";
 const DASHBOARD_SUPABASE_URL = "https://czrkxwhjjmnqntuntbmt.supabase.co";
 
