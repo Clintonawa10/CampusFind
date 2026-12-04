@@ -1,0 +1,35 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View your CampusFind notifications.">
+  <title>Notifications | TheCampusFinds</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">C</span> TheCampusFinds</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a><a href="items.html">Browse items</a>
+      <a href="claims.html">Claims</a>
+    </nav>
+  </header>
+  <main>
+    <section class="browse-hero"><span class="eyebrow">STAY UP TO DATE</span><h1>Notifications</h1><p>Updates about your claims and recovered items will appear here.</p></section>
+    <section class="browse-container notifications-container">
+      <div class="notifications-toolbar"><div><h2>Your updates</h2><p id="notificationSummary">Loading notifications…</p></div><button class="button button-outline" id="markAllReadButton" type="button" disabled>Mark all as read</button></div>
+      <div id="notificationsList" class="notifications-list" aria-live="polite"><div class="items-message"><h3>Loading notifications</h3><p>Please wait.</p></div></div>
+      <p id="notificationsNotice" class="dashboard-notice" role="status"></p>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">C</span> TheCampusFinds</a><span>Helping campus belongings find their way home.</span><span>© <span id="year"></span> TheCampusFinds</span></footer>
+  <script src="js/session.js"></script><script src="js/app.js"></script><script src="js/notifications.js"></script>
+</body>
+</html>

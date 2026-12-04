@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Browse approved lost and found items reported by your campus community."
+    />
+    <title>Browse Items | TheCampusFinds</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html"
+        ><span class="brand-mark">C</span> TheCampusFinds</a
+      >
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation"
+      >
+        ☰
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a class="active" href="items.html">Browse items</a>
+        <a href="index.html#how">Need Help?</a>
+        <!-- <a class="nav-login" href="login.html">Log in</a>
+        <a class="button button-small" href="register.html">Get started</a> -->
+      </nav>
+    </header>
+
+    <main>
+      <section class="browse-hero">
+        <span class="eyebrow">THE CAMPUS COMMUNITY BOARD</span>
+        <h1>Browse lost &amp; found items</h1>
+        <p>
+          Search reports from your campus community. If you recognise something
+          that belongs to you, open its details to learn more.
+        </p>
+      </section>
+
+      <section class="browse-container">
+        <div class="item-toolbar">
+          <input
+            class="item-search"
+            id="itemSearch"
+            type="search"
+            placeholder="Search by item, description or location..."
+            aria-label="Search items"
+          />
+          <select
+            class="item-select"
+            id="itemTypeFilter"
+            aria-label="Filter by item type"
+          >
+            <option value="">All item reports</option>
+            <option value="lost">Lost items</option>
+            <option value="found">Found items</option>
+          </select>
+          <select
+            class="item-select"
+            id="categoryFilter"
+            aria-label="Filter by category"
+          >
+            <option value="">All categories</option>
+          </select>
+          <button class="button" id="searchButton" type="button">
+            Search items
+          </button>
+        </div>
+
+        <div class="items-meta">
+          <span id="itemsCount">Loading items...</span>
+          <span>Showing approved reports</span>
+        </div>
+
+        <div class="items-grid" id="itemsGrid" aria-live="polite">
+          <div class="items-message">
+            <h3>Loading campus reports</h3>
+            <p>Please wait while we retrieve the latest items.</p>
+          </div>
+        </div>
+
+        <div class="items-pagination" id="itemsPagination" hidden>
+          <button id="previousPage" type="button">← Previous</button>
+          <span id="pageLabel">Page 1</span>
+          <button id="nextPage" type="button">Next</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="index.html"
+        ><span class="brand-mark">C</span> TheCampusFinds</a
+      >
+      <span>Helping campus belongings find their way home.</span>
+      <span>© <span id="year"></span> TheCampusFinds</span>
+    </footer>
+
+    <script src="js/session.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/items.js"></script>
+  </body>
+</html>

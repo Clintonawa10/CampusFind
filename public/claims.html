@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Submit and review CampusFind ownership claims."
+    />
+    <title>Claims | TheCampusFinds</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html"
+        ><span class="brand-mark">C</span> TheCampusFinds</a
+      ><button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation"
+      >
+        ☰
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="items.html">Browse items</a>
+        <a class="active" href="claims.html">Claims</a>
+        <a href="index.html#how">Need Help?</a>
+      </nav>
+    </header>
+    <main>
+      <section class="browse-hero">
+        <span class="eyebrow">OWNERSHIP VERIFICATION</span>
+        <h1>Manage claims</h1>
+        <p>
+          Track the claims you've submitted and review claims made on your
+          found-item reports.
+        </p>
+      </section>
+      <section class="browse-container">
+        <div class="claims-section">
+          <div class="dashboard-section-heading">
+            <h2>Claims I've submitted</h2>
+          </div>
+          <div id="myClaimsList" class="claims-list" aria-live="polite">
+            <div class="items-message">
+              <h3>Loading your claims</h3>
+              <p>Please wait.</p>
+            </div>
+          </div>
+        </div>
+        <div class="claims-section">
+          <div class="dashboard-section-heading">
+            <h2>Claims on my items</h2>
+          </div>
+          <div id="receivedClaimsList" class="claims-list" aria-live="polite">
+            <div class="items-message">
+              <h3>Loading received claims</h3>
+              <p>Please wait.</p>
+            </div>
+          </div>
+        </div>
+        <p id="claimsNotice" class="dashboard-notice" role="status"></p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a class="brand" href="index.html"
+        ><span class="brand-mark">C</span> TheCampusFinds</a
+      ><span>Helping campus belongings find their way home.</span
+      ><span>© <span id="year"></span> TheCampusFinds</span>
+    </footer>
+    <script src="js/session.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/claims.js"></script>
+  </body>
+</html>
