@@ -1,4 +1,4 @@
-const API_BASE_URL = "http://localhost:5000/api";
+  const API_BASE_URL = "https://campusfind-server-phi.vercel.app";
 
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");

@@ -60,7 +60,13 @@ app.use(errorHandler);
 
 const PORT = process.env.PORT || 5000;
 
-app.listen(PORT, () => {
-  console.log(`CampusFind backend running on port ${PORT}`);
-  console.log(`Environment: ${process.env.NODE_ENV || 'development'}`);
-});
+// Start the server when running locally.
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`CampusFind backend running on port ${PORT}`);
+    console.log(`Environment: ${process.env.NODE_ENV || 'development'}`);
+  });
+}
+
+// Export the Express app for Vercel.
+module.exports = app;
