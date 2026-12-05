@@ -174,7 +174,7 @@ body {
   display: grid;
   place-items: right;
   position: relative;
-  background-image: url(/public/images/students2.webp);
+  background-image: url(/images/students2.webp);
   
 }
 .art-orbit {
