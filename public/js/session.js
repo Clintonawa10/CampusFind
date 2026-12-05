@@ -1,6 +1,6 @@
 // CampusFind shared authentication/session helper.
 
-const SESSION_API_BASE_URL = "http://campusfind-api-ten.vercel.app/api";
+const SESSION_API_BASE_URL = "https://campusfind-api-ten.vercel.app/api";
 
 const SESSION_ACCESS_KEY = "campusfind_access_token";
 const SESSION_REFRESH_KEY = "campusfind_refresh_token";

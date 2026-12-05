@@ -1,6 +1,6 @@
 // CampusFinds API and public Supabase Storage configuration.
 // Update SUPABASE_URL with the Project URL from Supabase > Project Settings > API.
-const ITEMS_API_BASE_URL = "http://campusfind-api-ten.vercel.app/api";
+const ITEMS_API_BASE_URL = "https://campusfind-api-ten.vercel.app/api";
 const SUPABASE_URL = "https://czrkxwhjjmnqntuntbmt.supabase.co";
 const STORAGE_BUCKET = "campusfind-items";
 

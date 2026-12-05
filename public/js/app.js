@@ -1,4 +1,4 @@
-const API_BASE_URL = "http://campusfind-api-ten.vercel.app/api";
+const API_BASE_URL = "https://campusfind-api-ten.vercel.app/api";
 
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");

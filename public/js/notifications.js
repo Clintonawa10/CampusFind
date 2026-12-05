@@ -1,4 +1,4 @@
-const NOTIFICATIONS_API = "http://campusfind-api-ten.vercel.app/api";
+const NOTIFICATIONS_API = "https://campusfind-api-ten.vercel.app/api";
 const notificationList = document.getElementById("notificationsList");
 const notificationSummary = document.getElementById("notificationSummary");
 const markAllReadButton = document.getElementById("markAllReadButton");

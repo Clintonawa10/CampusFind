@@ -1,4 +1,4 @@
-const REPORT_API_BASE_URL = "http://campusfind-api-ten.vercel.app/api";
+const REPORT_API_BASE_URL = "https://campusfind-api-ten.vercel.app/api";
 const REPORT_MAX_IMAGE_SIZE = 5 * 1024 * 1024;
 function showReportMessage(message, type = "error") {
   const box = document.getElementById("reportMessage");

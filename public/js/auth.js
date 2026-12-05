@@ -1,4 +1,5 @@
-const AUTH_API_BASE_URL = "http://campusfind-api-ten.vercel.app/api";
+
+const AUTH_API_BASE_URL = "https://campusfind-api-ten.vercel.app/api";
 const ACCESS_TOKEN_KEY = "campusfind_access_token";
 const REFRESH_TOKEN_KEY = "campusfind_refresh_token";
 

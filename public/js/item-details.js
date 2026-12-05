@@ -1,5 +1,5 @@
 // Item details and ownership-claim submission.
-const DETAILS_API_BASE_URL = "http://campusfind-api-ten.vercel.app/api";
+const DETAILS_API_BASE_URL = "https://campusfind-api-ten.vercel.app/api";
 const DETAILS_SUPABASE_URL = "https://czrkxwhjjmnqntuntbmt.supabase.co";
 const DETAILS_STORAGE_BUCKET = "campusfind-items";
 const detailsContainer = document.getElementById("itemDetails");

@@ -1,5 +1,5 @@
 // Home page: latest reported items (signed-in users only).
-const HOME_API_BASE_URL = "http://campusfind-api-ten.vercel.app/api";
+const HOME_API_BASE_URL = "https://campusfind-api-ten.vercel.app/api";
 const HOME_SUPABASE_URL = "https://czrkxwhjjmnqntuntbmt.supabase.co";
 const HOME_STORAGE_BUCKET = "campusfind-items";
 const HOME_LATEST_LIMIT = 4;
